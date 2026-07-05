@@ -57,3 +57,15 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+=============================================================================================
+
+## Setup
+
+```bash
+# Create Angular 21 project
+npx @angular/cli@21 new ngrx-basics
+
+# Install NgRx 21
+ng add @ngrx/store@21
+```
